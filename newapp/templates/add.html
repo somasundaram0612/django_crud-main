@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+
+<body>
+    <div class="container1">
+        <h1>Add Member</h1>
+        <form action="{% url 'addrec' %}" method="post">
+            {% csrf_token %}
+            <label for="">First Name</label><br><br>
+            <input type="text" name="firstname"><br><br>
+
+            <label for="">Last Name</label><br><br>
+            <input type="text" name="lastname"><br><br>
+
+            <label for="">User Name</label><br><br>
+            <input type="text" name="username"><br><br>
+
+            <label for="">Date of Birth</label><br><br>
+            <input type="datetime-local" name="dob"><br><br>
+
+            <label for="">Email</label><br><br>
+            <input type="email" name="email"><br><br>
+
+            <label for="">STD</label><br><br>
+            <input type="text" name="std_code"><br><br>
+
+            <label for="">Contact</label><br><br>
+            <input type="number" name="contact"><br><br>
+
+            <label for="">Address</label><br><br>
+            <input type="text" name="address"><br><br>
+
+            <label for="">District</label><br><br>
+            <input type="text" name="district"><br><br>
+
+            <label for="">State</label><br><br>
+            <input type="text" name="state"><br><br>
+
+            <label for="">Pincode</label><br><br>
+            <input type="number" name="pincode"><br><br>
+
+
+            <label for="">Country</label><br><br>
+            <input type="text" name="country"><br><br>
+
+            <button type="submit" id="new">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>
